@@ -1,0 +1,61 @@
+:root {
+  --ink: #1d2b53;
+  --muted: #667085;
+  --paper: #fbf7ee;
+  --card: #ffffff;
+  --line: #eadfc8;
+  --green: #16825d;
+  --amber: #d97706;
+  --rose: #c2410c;
+  --blue: #2563eb;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: var(--paper); color: var(--ink); }
+.topbar { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; padding: 14px 22px; background: #fff; border-bottom: 1px solid var(--line); }
+.brand { color: var(--ink); text-decoration: none; font-size: 24px; font-weight: bold; }
+.brand-mark { display: inline-block; background: var(--green); color: #fff; width: 30px; height: 30px; line-height: 30px; text-align: center; border-radius: 8px; margin-right: 6px; }
+.nav { display: flex; flex-wrap: wrap; gap: 6px; }
+.nav a { color: var(--ink); text-decoration: none; padding: 8px 11px; border-radius: 999px; font-size: 14px; }
+.nav a.active, .nav a:hover { background: var(--ink); color: #fff; }
+.currency-pick { display: flex; gap: 8px; align-items: center; color: var(--muted); font-size: 13px; }
+select, input, button { font: inherit; }
+select, input { padding: 9px 10px; border: 1px solid var(--line); border-radius: 9px; background: #fff; color: var(--ink); }
+.page { max-width: 1180px; margin: 0 auto; padding: 26px 20px 42px; }
+h1 { font-size: 38px; margin: 0 0 10px; }
+h2 { font-size: 24px; margin: 26px 0 12px; }
+h3 { font-size: 17px; margin: 0 0 8px; }
+.lede { color: var(--muted); line-height: 1.55; font-size: 17px; margin: 0; }
+.kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 20px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 15px; padding: 16px; box-shadow: 0 8px 22px rgba(29,43,83,.06); }
+.kpi .label { font-size: 12px; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+.kpi .value { font-size: 27px; font-weight: bold; margin: 5px 0; }
+.kpi .sub { color: var(--muted); font-size: 13px; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.bar-row { display: grid; grid-template-columns: 130px 1fr 110px; gap: 10px; align-items: center; margin: 10px 0; font-size: 14px; }
+.bar-track { height: 12px; background: #f1e8d2; border-radius: 999px; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 999px; }
+.controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin: 16px 0; }
+.controls label, .form label { display: grid; gap: 6px; font-size: 13px; color: var(--muted); }
+.form { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; align-items: end; }
+.button { background: var(--green); color: #fff; border: 0; border-radius: 9px; padding: 10px 14px; cursor: pointer; font-weight: bold; }
+.button.secondary { background: var(--ink); }
+.button.ghost { background: #fff; color: var(--ink); border: 1px solid var(--line); padding: 7px 10px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.pos { color: var(--green); font-weight: bold; }
+.neg { color: var(--rose); font-weight: bold; }
+.pill { display: inline-block; padding: 3px 8px; border-radius: 999px; background: #eef4ff; color: var(--ink); font-size: 12px; }
+.progress { height: 12px; background: #f1e8d2; border-radius: 999px; overflow: hidden; margin: 8px 0; }
+.progress span { display: block; height: 100%; background: var(--green); }
+.note { background: #fff7e6; border: 1px solid #f0d9a8; border-radius: 12px; padding: 14px; line-height: 1.5; }
+.footer { border-top: 1px solid var(--line); color: var(--muted); padding: 20px; text-align: center; font-size: 13px; }
+.chart { width: 100%; height: auto; display: block; }
+@media (max-width: 760px) {
+  .grid-2, .grid-3, .form { grid-template-columns: 1fr; }
+  .kpi-grid { grid-template-columns: 1fr 1fr; }
+  h1 { font-size: 30px; }
+  .bar-row { grid-template-columns: 95px 1fr 85px; }
+  .topbar { padding: 12px 14px; }
+  .page { padding: 18px 12px 32px; }
+}

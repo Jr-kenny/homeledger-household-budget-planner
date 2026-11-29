@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger: Household Budget Planner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/dashboard"><span class="brand-mark">H</span> HomeLedger</a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#/dashboard">Dashboard</a>
+    <a href="#/transactions">Transactions</a>
+    <a href="#/budgets">Budgets</a>
+    <a href="#/goals">Goals and bills</a>
+    <a href="#/guide">Guide</a>
+  </nav>
+  <label class="currency-pick">Currency
+    <select id="currencySelect" aria-label="Choose currency">
+      <option value="NGN">NGN</option>
+      <option value="USD">USD</option>
+      <option value="KES">KES</option>
+      <option value="GHS">GHS</option>
+    </select>
+  </label>
+</header>
+<main id="app" class="page"></main>
+<footer class="footer"><p>HomeLedger keeps the household plan on this device. Figures update as soon as a transaction, budget, goal or bill changes.</p></footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
